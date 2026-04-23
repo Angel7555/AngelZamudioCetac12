@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Sistema CETAC 12 Avanzado</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<!-- LOGIN -->
+<div id="login">
+    <h2>Sistema CETAC 12</h2>
+    <input id="usuario" placeholder="Usuario"><br>
+    <input id="password" type="password" placeholder="Contraseña"><br>
+    <button onclick="entrar()">Ingresar</button>
+</div>
+
+<!-- APP -->
+<div id="app" style="display:none;">
+
+<div class="sidebar">
+    <h2>CETAC 12</h2>
+    <button onclick="mostrar('dashboard')">Inicio</button>
+    <button onclick="mostrar('registro')">Registrar</button>
+    <button onclick="mostrar('lista')">Alumnos</button>
+    <button onclick="mostrar('calificaciones')">Calificaciones</button>
+</div>
+
+<div class="main">
+
+<!-- DASHBOARD -->
+<div id="dashboard" class="seccion activa">
+    <div class="card">
+        <h2>Panel Principal</h2>
+        <p>Sistema escolar con gestión completa</p>
+    </div>
+</div>
+
+<!-- REGISTRO -->
+<div id="registro" class="seccion">
+    <div class="card">
+        <h2>Registrar Alumno</h2>
+        <input id="nombre" placeholder="Nombre">
+        <input id="grupo" placeholder="Grupo">
+        <button onclick="registrar()">Guardar</button>
+    </div>
+</div>
+
+<!-- LISTA -->
+<div id="lista" class="seccion">
+    <div class="card">
+        <h2>Lista de Alumnos</h2>
+        <table id="tablaAlumnos"></table>
+    </div>
+</div>
+
+<!-- CALIFICACIONES -->
+<div id="calificaciones" class="seccion">
+    <div class="card">
+        <h2>Agregar Calificación</h2>
+        <input id="alumnoCal" placeholder="Nombre">
+        <input id="calificacion" placeholder="Calificación">
+        <button onclick="guardarCalificacion()">Guardar</button>
+    </div>
+
+    <div class="card">
+        <h2>Calificaciones</h2>
+        <table id="tablaCalificaciones"></table>
+    </div>
+</div>
+
+</div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

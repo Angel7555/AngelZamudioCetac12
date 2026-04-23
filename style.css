@@ -1,0 +1,52 @@
+body {
+    margin:0;
+    font-family:Arial;
+    background:#7690c7ee;
+    overflow:hidden; /* IMPORTANTE */
+}
+
+#login {text-align:center;margin-top:100px;}
+input {padding:8px;margin:5px;}
+button {padding:8px 12px;background:#1fd81f;color:rgb(5, 9, 250);border:none;cursor:pointer;}
+
+.sidebar {
+    width:220px;height:100vh;background:#0b5c00;
+    position:fixed;color:rgba(11, 55, 177, 0.856);
+}
+.sidebar h2 {text-align:center;}
+.sidebar button {
+    width:100%;background:none;color:rgba(63, 245, 8, 0.733);
+    text-align:left;padding:12px;
+}
+.sidebar button:hover {background:#005780;}
+
+.main {margin-left:220px;padding:20px;}
+
+.card {
+    background:rgba(224, 0, 0, 0.877);
+    padding:20px;
+    margin:10px 0;
+    border-radius:10px;
+}
+
+table {width:100%;border-collapse:collapse;}
+td,th {border:1px solid #ccc;padding:8px;text-align:center;}
+
+.seccion {display:none;}
+.activa {display:block;}
+
+/* ❄️ NIEVE */
+.nieve {
+    position:fixed;
+    top:-10px;
+    color:white;
+    font-size:10px;
+    pointer-events:none;
+    animation: caer linear infinite;
+}
+
+@keyframes caer {
+    to {
+        transform: translateY(100vh);
+    }
+}
